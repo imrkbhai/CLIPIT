@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101116">
+    <title>Sign in · CLIPIT</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body class="login-page">
+    <main class="login-card">
+      <a class="brand login-brand" href="/" aria-label="CLIPIT"><span class="brand-mark">C</span><span>CLIPIT<span class="brand-period">.</span></span></a>
+      <p class="eyebrow">SHARED WORKSPACE</p>
+      <h1>Sign in to CLIPIT</h1>
+      <p class="page-subtitle">Use the account provided by your workspace administrator.</p>
+      <form id="login-form">
+        <div class="field"><label for="username">Username</label><input class="input" id="username" name="username" autocomplete="username" required></div>
+        <div class="field"><label for="password">Password</label><input class="input" id="password" name="password" type="password" autocomplete="current-password" required></div>
+        <button class="button" type="submit">Sign in</button>
+        <p id="login-error" class="job-error" role="alert" hidden></p>
+      </form>
+    </main>
+    <script src="/login.js" defer></script>
+  </body>
+</html>

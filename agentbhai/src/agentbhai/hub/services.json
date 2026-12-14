@@ -1,0 +1,29 @@
+{
+  "_comment": "Module processes started by `python -m agentbhai.hub up` or the Modules page. {clipit} is the CLIPIT folder, {agenttube} CLIPIT's automation module (override with AGENTBHAI_HUB_AGENTTUBE_DIR), {node} CLIPIT's bundled Node when present, {py} the venv python path suffix for this OS. CLIPIT itself starts the AgentBhai dashboard and this hub.",
+  "services": [
+    {
+      "name": "clipit",
+      "cwd": "{clipit}",
+      "command": ["{node}", "server.js"],
+      "env": {"PORT": "4173", "CLIPPER_DASHBOARD_PORT": "4174"},
+      "requires": ["{clipit}/.venv-clipper/{py}"],
+      "port": 4173
+    },
+    {
+      "name": "agenttube",
+      "cwd": "{agenttube}",
+      "command": ["{node}", "index.js"],
+      "env": {"AUTOMATION_PORT": "3456"},
+      "requires": ["{agenttube}/node_modules"],
+      "port": 3456
+    },
+    {
+      "name": "agentbhai",
+      "cwd": "{workspace}",
+      "command": ["{python}", "-m", "agentbhai", "dashboard", "--port", "4175", "--workspace", "{workspace}"],
+      "env": {},
+      "requires": [],
+      "port": 4175
+    }
+  ]
+}

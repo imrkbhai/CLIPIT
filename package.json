@@ -1,0 +1,20 @@
+{
+  "name": "clipit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local-first dashboard prototype for video creation and publishing workflows.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test auth.test.js server.test.js",
+    "automation": "node automation/index.js",
+    "automation:setup": "node automation/walkthrough.js",
+    "test:automation": "node automation/test.js"
+  },
+  "dependencies": {
+    "gsap": "3.14.2",
+    "hyperframes": "0.9.98"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,16 @@
+.git
+.venv-clipper
+.tools
+node_modules
+__pycache__
+*.py[cod]
+.env
+data
+*.log
+automation/node_modules
+automation/data
+automation/uploads
+automation/logs
+automation/config/credentials.json
+automation/config/tokens.json
+studio

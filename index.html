@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101116">
+    <meta name="description" content="CLIPIT — your video creation and publishing workspace.">
+    <title>CLIPIT — Video workspace</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="main-navigation" aria-label="Main navigation">
+        <div class="sidebar-header">
+          <a class="brand" href="#" data-page="overview" aria-label="CLIPIT home">
+            <span class="brand-mark" aria-hidden="true">C</span>
+            <span>CLIPIT<span class="brand-period">.</span></span>
+          </a>
+          <button class="sidebar-toggle" type="button" data-action="toggle-sidebar" aria-expanded="true" aria-controls="main-navigation" aria-label="Minimize workspace sidebar" title="Minimize workspace sidebar"><span aria-hidden="true">‹</span></button>
+        </div>
+        <p class="nav-label first-label">WORKSPACE</p>
+        <nav class="primary-nav">
+          <button class="nav-item active" data-page="overview" title="Overview"><span class="nav-icon">⌂</span>Overview</button>
+          <div class="nav-group" id="clipstudio-group">
+            <div class="nav-group-head">
+              <button class="nav-item" data-page="clipstudio" title="ClipStudio"><span class="nav-icon">▣</span>ClipStudio</button>
+              <button class="nav-toggle" type="button" data-action="toggle-nav-group" aria-expanded="true" aria-controls="clipstudio-subitems" aria-label="Show or hide ClipStudio pages" title="Show or hide All Videos and Downloads"><span aria-hidden="true">⌄</span></button>
+            </div>
+            <div class="nav-subitems" id="clipstudio-subitems">
+              <button class="nav-item nav-subitem" data-page="allvideos" title="All Videos"><span class="nav-icon">▤</span>All Videos</button>
+              <button class="nav-item nav-subitem" data-page="downloads" title="Downloads"><span class="nav-icon">⇩</span>Downloads</button>
+            </div>
+          </div>
+          <button class="nav-item" data-page="viralclone" title="ViralClone"><span class="nav-icon">◈</span>ViralClone</button>
+          <button class="nav-item" data-page="trendscout" title="Trend Scout"><span class="nav-icon">⌕</span>Trend Scout</button>
+          <button class="nav-item" data-page="videostudio" title="VideoStudio"><span class="nav-icon">▶</span>VideoStudio</button>
+          <button class="nav-item" data-page="creatoragents" title="Agents"><span class="nav-icon">✧</span>Agents</button>
+          <button class="nav-item" data-page="social" title="Social Publishing"><span class="nav-icon">↗</span>Social Publishing</button>
+          <button class="nav-item" data-page="campaigns" title="Campaigns"><span class="nav-icon">✦</span>Campaigns</button>
+        </nav>
+        <p class="nav-label secondary-label">MANAGE</p>
+        <nav class="primary-nav">
+          <button class="nav-item" data-page="review" title="Review queue"><span class="nav-icon">☷</span>Review queue<span class="nav-count" id="review-count">0</span></button>
+          <button class="nav-item" data-page="integrations" title="Integrations"><span class="nav-icon">⌘</span>Integrations</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <button class="profile-button" id="account-button" data-action="logout" aria-label="Local workspace" title="Local workspace">
+            <span class="profile-avatar">R</span>
+            <span class="profile-name">Rakesh<small>Local workspace</small></span>
+            <span class="chevron" aria-hidden="true">···</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>Workspace</span><span class="breadcrumb-slash">/</span><strong id="current-crumb">Overview</strong></div>
+          <nav class="social-links" aria-label="CLIPIT on social media">
+              <a class="social-link" href="https://github.com/imrkbhai/Agenttube" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)" title="GitHub">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.75 2.26 4.1 1.6.1-.72.4-1.22.72-1.5-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.43-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a class="social-link" href="https://x.com/imd_rky" target="_blank" rel="noopener noreferrer" aria-label="X (opens in a new tab)" title="X">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path fill="currentColor" d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.63 7.58H.48l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.55h2.04L6.49 3.19H4.3l13.31 17.51Z"/></svg>
+                <span>X</span>
+              </a>
+              <a class="social-link" href="https://www.instagram.com/imd_rky/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)" title="Instagram">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.8" r="1.2" fill="currentColor"/></svg>
+                <span>Instagram</span>
+              </a>
+          </nav>
+          <div class="topbar-actions">
+            <span class="local-status not-ready" id="backend-status" role="status" aria-label="Clip engine not ready" title="Clip engine not ready"><span class="status-dot" aria-hidden="true"></span></span>
+          </div>
+        </header>
+        <div id="app-content" class="page-content" tabindex="-1"></div>
+        <footer class="app-footer">
+          <span>CLIPIT <span class="footer-muted">· Local-first video workspace</span></span>
+          <span class="footer-note">Files stay on this computer · Posts require your approval</span>
+        </footer>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="/js/core.js" defer></script>
+    <script src="/js/pages-create.js" defer></script>
+    <script src="/js/pages-publish.js" defer></script>
+    <script src="/js/pages-settings.js" defer></script>
+    <script src="/js/actions.js" defer></script>
+    <script src="/js/main.js" defer></script>
+  </body>
+</html>

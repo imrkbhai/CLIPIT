@@ -1,0 +1,21 @@
+services:
+  clipit:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      CLIPIT_HOST: 0.0.0.0
+      CLIPIT_AUTH_ENABLED: "true"
+      CLIPIT_TRUST_PROXY: "true"
+      CLIPIT_COOKIE_SECURE: "true"
+      CLIPPER_DATA_DIR: /data/clips
+      HF_HOME: /data/huggingface
+      XDG_CACHE_HOME: /data/cache
+    ports:
+      - "127.0.0.1:${PORT:-4173}:4173"
+    volumes:
+      - clipit-data:/data
+
+volumes:
+  clipit-data:

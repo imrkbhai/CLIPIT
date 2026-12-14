@@ -1,0 +1,15 @@
+yt-dlp[default]>=2026.10.26
+faster-whisper>=1.2.1
+opencv-python-headless>=4.10,<5
+google-genai>=1.0
+truststore>=0.10
+python-dotenv>=1.0
+numpy>=1.26
+edge-tts>=7.0
+pyttsx3>=2.90
+pillow>=10.0
+requests>=2.31
+requests-toolbelt>=1.0
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.0
