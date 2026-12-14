@@ -1,6 +1,10 @@
 # CLIPIT
 
-CLIPIT is a local-first video workspace with a Node.js dashboard and its bundled Python video-processing backend:
+## About
+
+🎬 CLIPIT is a local-first, self-hosted creator workspace for YouTube. Research topics, draft scripts and SEO metadata, create narrated videos with local or cloud AI, and review each video before publishing. Its automation agent schedules approved content and learns from channel analytics. Supports Gemini, OpenAI, OpenRouter, DeepSeek, Ollama, and more.
+
+The workspace includes:
 
 - **ClipStudio** — create reviewable clips from supported video URLs or local video; choose fast audio-first processing or full-source processing.
 - **ViralClone** — generate original script variants from a reference video using Gemini or a local Ollama model.
